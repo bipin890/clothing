@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Vera",
+  "description": "Minimalist luxury clothing house featuring tailored outerwear, linen suiting, and cashmere essentials with nationwide Cash on Delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
